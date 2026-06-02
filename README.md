@@ -17,8 +17,8 @@ A Árvore B é uma estrutura de dados de busca especializada, projetada para fun
 
 ## 🛠️ Tecnologias Utilizadas
 
-* **Linguagem:** [Insira a linguagem aqui, ex: C / C++ / Java / Python]
-* **Paradigma:** [Ex: Programação Orientada a Objetos / Funcional / Estruturada]
+* **Linguagem:** [JAVA]
+
 
 ---
 
